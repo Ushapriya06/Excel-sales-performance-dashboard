@@ -94,4 +94,4 @@ Excel-sales-performance-dashboard/
 ## 📬 Connect
 
 - **GitHub:** [Ushapriya06](https://github.com/Ushapriya06)
-- **Email:** gushapriya15@gmail.com
+- **Email:** ushapriya006@gmail.com
